@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NovaAI, agencia de inteligencia artificial</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 body{margin:0}
@@ -41,6 +42,16 @@ html[data-vista=inicio] section#inicio-mas{display:block!important}
 html[data-vista=contacto] #nv-fijo{display:none!important}
 html[data-vista=inicio] section#inicio-info{display:block!important}
 @media (max-width:760px){#inicio-info{padding:48px 16px!important;border-radius:28px!important}}
+#nv-barra{display:none}
+#nv-sig{display:flex;justify-content:center;padding:36px 20px 48px}
+#nv-sig a{display:inline-flex;align-items:center;min-height:52px;padding:0 28px;border-radius:999px;background:#edd8c4;font-weight:700;font-size:17px;text-decoration:none}
+html[data-vista=inicio] #nv-sig,html[data-vista=contacto] #nv-sig{display:none}
+@media (max-width:760px){header nav,#nv-fijo{display:none!important}
+body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+#nv-barra{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fffdfb;border-top:1px solid #ecdfd3;padding:6px 4px calc(6px + env(safe-area-inset-bottom));font-family:Urbanist,system-ui,sans-serif}
+#nv-barra a{flex:1;min-width:0;min-height:54px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-decoration:none;color:#5e515c;font-size:12px;font-weight:600;border-radius:16px;-webkit-tap-highlight-color:transparent}
+#nv-barra a[aria-current]{background:#221a24;color:#fff}
+#nv-barra a:hover{translate:none}}
 </style>
 </head>
 <body>
@@ -48,6 +59,7 @@ html[data-vista=inicio] section#inicio-info{display:block!important}
 <header style="max-width: 1200px; margin: 0 auto; padding: 20px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
 <a href="#inicio" style="display: flex; align-items: center; gap: 10px; text-decoration: none; font-size: 27px; font-weight: 800"><svg width="34" height="34" viewBox="0 0 24 24" fill="#221a24" aria-hidden="true"><path d="M12 0C13.2 7 17 10.800 24 12 17 13.200 13.200 17 12 24 10.800 17 7 13.200 0 12 7 10.800 10.800 7 12 0Z"></path></svg>NovaAI</a>
 <nav style="display: flex; flex-wrap: wrap; gap: 4px; font-size: 16px; font-weight: 600">
+<a href="#inicio" style="padding: 12px 14px; text-decoration: none">Inicio</a>
 <a href="#servicios" style="padding: 12px 14px; text-decoration: none">Servicios</a>
 <a href="#pasos" style="padding: 12px 14px; text-decoration: none">Cómo funciona</a>
 <a href="#precios" style="padding: 12px 14px; text-decoration: none">Precios</a>
@@ -67,7 +79,7 @@ html[data-vista=inicio] section#inicio-info{display:block!important}
 </div>
 </div>
 <div style="flex: 1 1 440px; min-width: 0; background: #e8d5c4; border-radius: 180px 32px 32px 32px; padding: 14px; box-shadow: 0 30px 60px -30px rgba(74,45,28,0.5)">
-<img src="hero.png" alt="Escritorio con laptop e íconos de video, código, métricas e imágenes" style="display: block; width: 100%; aspect-ratio: 611 / 340; object-fit: cover; border-radius: 168px 22px 22px 22px">
+<img src="hero.webp" fetchpriority="high" width="611" height="340" alt="Escritorio con laptop e íconos de video, código, métricas e imágenes" style="display: block; width: 100%; aspect-ratio: 611 / 340; object-fit: cover; border-radius: 168px 22px 22px 22px">
 </div>
 </section>
 
@@ -232,6 +244,7 @@ html[data-vista=inicio] section#inicio-info{display:block!important}
 </div>
 </section>
 
+<div id="nv-sig"><a href="#servicios">Ver servicios →</a></div>
 <footer style="border-top: 1px solid #e8dbd0">
 <div style="max-width: 1200px; margin: 0 auto; padding: 26px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px">
 <div style="font-size: 23px; font-weight: 800">NovaAI</div>
@@ -241,6 +254,7 @@ html[data-vista=inicio] section#inicio-info{display:block!important}
 </footer>
 </div>
 <a id="nv-fijo" href="#contacto" style="position: fixed; right: 18px; bottom: 18px; z-index: 50; background: #221a24; color: #fff; text-decoration: none; padding: 15px 22px; border-radius: 999px; font-family: Urbanist, system-ui, sans-serif; font-weight: 700; font-size: 16px; border: 1px solid #e8c4a5">Escríbenos</a>
+<nav id="nv-barra" aria-label="Menú"><a href="#inicio"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8M5 10v10h14V10"/></svg><span>Inicio</span></a><a href="#servicios"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg><span>Servicios</span></a><a href="#pasos"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg><span>Proceso</span></a><a href="#precios"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13l-7 7-10-10V3h7l10 10zM7.5 7.5h.01"/></svg><span>Precios</span></a><a href="#contacto"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13 8l-5 1 1.5-4.5A9 9 0 1 1 21 12z"/></svg><span>Contacto</span></a></nav>
 <script>
 class Component {
 componentDidMount() {
@@ -248,8 +262,10 @@ const mq = window.matchMedia('(prefers-reduced-motion: reduce)');
 this.anims = [];
 const root = document.documentElement;
 const vistas = ['inicio','servicios','pasos','precios','clientes','contacto'];
-const marcar = (id) => { root.setAttribute('data-vista', id); document.querySelectorAll('nav a').forEach((a) => { if (a.getAttribute('href') === '#' + id) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); }); window.scrollTo({top:0, behavior:'instant'}); };
-marcar('inicio');
+const marcar = (id) => { root.setAttribute('data-vista', id); document.querySelectorAll('nav a').forEach((a) => { if (a.getAttribute('href') === '#' + id) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); }); const n = {servicios:['pasos','Ver cómo funciona →'], pasos:['precios','Ver precios →'], precios:['contacto','Cotizar mi proyecto →'], clientes:['contacto','Cotizar mi proyecto →']}[id]; const b = document.querySelector('#nv-sig a'); if (n && b) { b.setAttribute('href', '#' + n[0]); b.textContent = n[1]; } window.scrollTo({top:0, behavior:'instant'}); };
+const deUrl = () => { const h = location.hash.slice(1); return vistas.includes(h) ? h : 'inicio'; };
+marcar(deUrl());
+window.addEventListener('popstate', () => { const v = deUrl(); marcar(v); this.enter(v); });
 this.enter = () => {};
 this.onClick = (e) => {
 const a = e.target.closest && e.target.closest('a[href^="#"]');
@@ -257,12 +273,14 @@ if (!a) return;
 const id = a.getAttribute('href').slice(1);
 if (!vistas.includes(id)) return;
 e.preventDefault();
+if (id !== root.getAttribute('data-vista')) history.pushState(null, '', '#' + id);
 marcar(id);
 this.enter(id);
 };
 document.addEventListener('click', this.onClick, true);
 if (!Element.prototype.animate) return;
-const play = (el, delay, from) => { this.anims.push(el.animate([from || {opacity:0, transform:'translateY(46px) scale(.94)', filter:'blur(8px)'}, {opacity:1, transform:'none', filter:'blur(0px)'}], {duration:850, delay, easing:'cubic-bezier(.2,.8,.2,1)', fill:'backwards'})); };
+const cel = window.matchMedia('(max-width: 760px)').matches; const k = cel ? .35 : .6;
+const play = (el, delay, from) => { this.anims.push(el.animate([from || {opacity:0, transform: cel ? 'translateY(22px)' : 'translateY(36px) scale(.96)'}, {opacity:1, transform:'none'}], {duration: cel ? 380 : 600, delay: (delay || 0) * k, easing:'cubic-bezier(.2,.8,.2,1)', fill:'backwards'})); };
 const q = (s) => Array.from(document.querySelectorAll(s));
 const groups = {servicios:['#servicios > div > div:first-child', '#servicios > div > div:last-child'], pasos:['#pasos > div:first-child', '#pasos > div:last-child'], precios:['#precios > div > div:first-child', '#precios > div > div:last-child'], clientes:['#clientes'], contacto:['#contacto']};
 this.enter = (id) => {
@@ -271,7 +289,7 @@ this.anims.forEach((a) => a.cancel());
 this.anims = [];
 if (id === 'inicio') {
 q('#inicio > div:first-child > *').forEach((el, i) => play(el, 250 + i * 190));
-q('#inicio > div:last-child').forEach((el) => play(el, 500, {opacity:0, transform:'translateX(90px) scale(.88)', filter:'blur(12px)'}));
+q('#inicio > div:last-child').forEach((el) => play(el, 500, {opacity:0, transform: cel ? 'translateY(22px)' : 'translateX(60px) scale(.94)'}));
 this.watch(['#inicio-info > div > div:first-child', '#inicio-info > div > div:last-child', '#inicio-mas > div']);
 return;
 }
@@ -284,12 +302,12 @@ if (!e.isIntersecting) return;
 this.io.unobserve(e.target);
 const d = delays.get(e.target);
 play(e.target, d);
-e.target.querySelectorAll('h3, p').forEach((c, j) => play(c, d + 220 + j * 90, {opacity:0, transform:'translateY(18px)'}));
+if (!cel) e.target.querySelectorAll('h3, p').forEach((c, j) => play(c, d + 220 + j * 90, {opacity:0, transform:'translateY(18px)'}));
 }), {threshold:0.08});
-lista.forEach((g) => q(g + ' > *').forEach((el, i) => { delays.set(el, i * 140); this.io.observe(el); }));
+lista.forEach((g) => q(g + ' > *').forEach((el, i) => { delays.set(el, cel ? 0 : i * 140); this.io.observe(el); }));
 };
 this.t = setTimeout(() => {
-this.enter('inicio');
+this.enter(deUrl());
 q('header > *').forEach((el, i) => play(el, i * 130, {opacity:0, transform:'translateY(-30px)'}));
 }, 30);
 this.onMq = () => { if (false) { this.anims.forEach((a) => a.cancel()); this.io && this.io.disconnect(); } };
