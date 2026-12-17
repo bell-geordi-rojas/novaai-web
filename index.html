@@ -33,6 +33,12 @@ header nav{order:3;flex:1 1 100%;flex-wrap:nowrap!important;overflow-x:auto;scro
 footer>div{justify-content:center!important;text-align:center}footer nav{justify-content:center}}
 @media (hover:none){img:hover{scale:1}}
 html,body{background:#f9f4ef}
+html[data-vista=inicio] section#inicio-mas{display:block!important}
+#inicio-mas summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:44px;font-size:19px;font-weight:700}
+#inicio-mas summary::-webkit-details-marker{display:none}#inicio-mas summary::after{content:"+";font-size:28px;color:#8a5435;transition:rotate .3s ease}
+#inicio-mas details[open] summary::after{rotate:45deg}
+.nv-card{transition:translate .35s ease}.nv-card:hover{translate:0 -6px}
+html[data-vista=contacto] #nv-fijo{display:none!important}
 html[data-vista=inicio] section#inicio-info{display:block!important}
 @media (max-width:760px){#inicio-info{padding:48px 16px!important;border-radius:28px!important}}
 </style>
@@ -96,6 +102,30 @@ html[data-vista=inicio] section#inicio-info{display:block!important}
 </div>
 </div>
 </div>
+</section>
+
+<section id="inicio-mas">
+<div style="max-width: 1200px; margin: 0 auto; padding: 24px 20px 56px"><div style="text-align: center; display: flex; flex-direction: column; align-items: center; gap: 14px; margin-bottom: 38px"><div style="background: #edd8c4; border-radius: 999px; padding: 8px 17px; font-weight: 600; font-size: 14px">¿Te suena esto?</div><h2 style="margin: 0; font-size: clamp(30px, 4vw, 44px); line-height: 1.1; font-weight: 800; letter-spacing: -0.015em">Problemas que te podemos quitar de encima</h2></div><div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 20px">
+<div class="nv-card" style="background: #fffdfb; border: 1px solid #ecdfd3; border-radius: 26px; padding: 26px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 22px; line-height: 1.25">Te escriben de noche y respondes al día siguiente</h3><p style="margin: 0; font-size: 17px; line-height: 1.5; color: #4f434d"><strong style="color: #8a5435">Con NovaAI:</strong> un chatbot contesta al momento y te pasa solo a quien quiere comprar.</p></div>
+<div class="nv-card" style="background: #fffdfb; border: 1px solid #ecdfd3; border-radius: 26px; padding: 26px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 22px; line-height: 1.25">Se te va el día copiando pedidos y haciendo reportes</h3><p style="margin: 0; font-size: 17px; line-height: 1.5; color: #4f434d"><strong style="color: #8a5435">Con NovaAI:</strong> un programa lo registra y arma el reporte por ti.</p></div>
+<div class="nv-card" style="background: #fffdfb; border: 1px solid #ecdfd3; border-radius: 26px; padding: 26px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 22px; line-height: 1.25">Tienes un buen producto, pero en internet no se nota</h3><p style="margin: 0; font-size: 17px; line-height: 1.5; color: #4f434d"><strong style="color: #8a5435">Con NovaAI:</strong> te hacemos una web y contenido que muestran lo que vales.</p></div>
+</div></div>
+<div style="max-width: 1200px; margin: 0 auto; padding: 24px 20px 56px"><div style="text-align: center; display: flex; flex-direction: column; align-items: center; gap: 14px; margin-bottom: 38px"><div style="background: #edd8c4; border-radius: 999px; padding: 8px 17px; font-weight: 600; font-size: 14px">Ejemplos por rubro</div><h2 style="margin: 0; font-size: clamp(30px, 4vw, 44px); line-height: 1.1; font-weight: 800; letter-spacing: -0.015em">¿Qué haríamos en tu negocio?</h2></div><div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 20px">
+<div class="nv-card" style="background: #221a24; color: #fff; border-radius: 26px; padding: 28px; display: flex; flex-direction: column; gap: 16px"><h3 style="margin: 0; font-size: 23px; color: #e8c4a5">Restaurante o cafetería</h3><ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 11px; font-size: 17px; line-height: 1.4"><li style="display: flex; gap: 10px"><span aria-hidden="true" style="color: #e8c4a5">✓</span><span>Pedidos y reservas por WhatsApp</span></li><li style="display: flex; gap: 10px"><span aria-hidden="true" style="color: #e8c4a5">✓</span><span>Carta digital en tu web</span></li><li style="display: flex; gap: 10px"><span aria-hidden="true" style="color: #e8c4a5">✓</span><span>Reels de tus platos</span></li></ul></div>
+<div class="nv-card" style="background: #221a24; color: #fff; border-radius: 26px; padding: 28px; display: flex; flex-direction: column; gap: 16px"><h3 style="margin: 0; font-size: 23px; color: #e8c4a5">Consultorio o clínica</h3><ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 11px; font-size: 17px; line-height: 1.4"><li style="display: flex; gap: 10px"><span aria-hidden="true" style="color: #e8c4a5">✓</span><span>Agenda de citas automática</span></li><li style="display: flex; gap: 10px"><span aria-hidden="true" style="color: #e8c4a5">✓</span><span>Recordatorios a pacientes</span></li><li style="display: flex; gap: 10px"><span aria-hidden="true" style="color: #e8c4a5">✓</span><span>Respuestas a preguntas frecuentes</span></li></ul></div>
+<div class="nv-card" style="background: #221a24; color: #fff; border-radius: 26px; padding: 28px; display: flex; flex-direction: column; gap: 16px"><h3 style="margin: 0; font-size: 23px; color: #e8c4a5">Tienda de ropa o productos</h3><ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 11px; font-size: 17px; line-height: 1.4"><li style="display: flex; gap: 10px"><span aria-hidden="true" style="color: #e8c4a5">✓</span><span>Tienda online</span></li><li style="display: flex; gap: 10px"><span aria-hidden="true" style="color: #e8c4a5">✓</span><span>Control de inventario</span></li><li style="display: flex; gap: 10px"><span aria-hidden="true" style="color: #e8c4a5">✓</span><span>Fotos, anuncios y videos con IA</span></li></ul></div>
+</div></div>
+<div style="max-width: 860px; margin: 0 auto; padding: 24px 20px 56px"><div style="text-align: center; display: flex; flex-direction: column; align-items: center; gap: 14px; margin-bottom: 38px"><div style="background: #edd8c4; border-radius: 999px; padding: 8px 17px; font-weight: 600; font-size: 14px">Preguntas frecuentes</div><h2 style="margin: 0; font-size: clamp(30px, 4vw, 44px); line-height: 1.1; font-weight: 800; letter-spacing: -0.015em">Lo que seguro te estás preguntando</h2></div><div style="display: flex; flex-direction: column; gap: 12px">
+<details style="background: #fffdfb; border: 1px solid #ecdfd3; border-radius: 22px; padding: 12px 22px"><summary>¿Necesito saber de tecnología?</summary><p style="margin: 8px 0 10px; font-size: 17px; line-height: 1.55; color: #4f434d">No. Tú nos explicas cómo trabajas hoy y nosotros nos encargamos de la parte técnica.</p></details>
+<details style="background: #fffdfb; border: 1px solid #ecdfd3; border-radius: 22px; padding: 12px 22px"><summary>¿Cuánto cuesta?</summary><p style="margin: 8px 0 10px; font-size: 17px; line-height: 1.55; color: #4f434d">Depende de lo que necesites. Antes de empezar recibes una propuesta con el precio, para que decidas con todo claro.</p></details>
+<details style="background: #fffdfb; border: 1px solid #ecdfd3; border-radius: 22px; padding: 12px 22px"><summary>¿Cuánto se demora?</summary><p style="margin: 8px 0 10px; font-size: 17px; line-height: 1.55; color: #4f434d">Depende del proyecto: no es lo mismo editar un video que automatizar un proceso entero. El plazo va escrito en tu propuesta.</p></details>
+<details style="background: #fffdfb; border: 1px solid #ecdfd3; border-radius: 22px; padding: 12px 22px"><summary>¿Funciona con mi WhatsApp y mis herramientas?</summary><p style="margin: 8px 0 10px; font-size: 17px; line-height: 1.55; color: #4f434d">En muchos casos sí. Lo revisamos contigo antes de cotizar y te decimos qué se puede conectar y qué no.</p></details>
+<details style="background: #fffdfb; border: 1px solid #ecdfd3; border-radius: 22px; padding: 12px 22px"><summary>¿Y si no sé qué necesito?</summary><p style="margin: 8px 0 10px; font-size: 17px; line-height: 1.55; color: #4f434d">Cuéntanos qué tarea te quita más tiempo. Con eso te proponemos por dónde empezar.</p></details>
+</div></div>
+<div style="max-width: 1152px; margin: 0 auto; padding: 0 20px 64px"><div style="background: #221a24; color: #fff; border-radius: 32px; padding: 44px 28px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 20px">
+<h2 style="margin: 0; font-size: clamp(27px, 3.4vw, 38px); line-height: 1.15; font-weight: 700; max-width: 640px">Cuéntanos qué tarea ya no quieres volver a hacer a mano</h2>
+<a href="#contacto" style="background: #e8c4a5; color: #221a24; text-decoration: none; padding: 17px 32px; border-radius: 999px; font-weight: 700; font-size: 18px">Quiero mi propuesta →</a>
+</div></div>
 </section>
 
 <section id="servicios" style="background: #fffdfb; border-radius: 48px; padding: 80px 24px">
@@ -210,6 +240,7 @@ html[data-vista=inicio] section#inicio-info{display:block!important}
 </div>
 </footer>
 </div>
+<a id="nv-fijo" href="#contacto" style="position: fixed; right: 18px; bottom: 18px; z-index: 50; background: #221a24; color: #fff; text-decoration: none; padding: 15px 22px; border-radius: 999px; font-family: Urbanist, system-ui, sans-serif; font-weight: 700; font-size: 16px; border: 1px solid #e8c4a5">Escríbenos</a>
 <script>
 class Component {
 componentDidMount() {
@@ -241,7 +272,7 @@ this.anims = [];
 if (id === 'inicio') {
 q('#inicio > div:first-child > *').forEach((el, i) => play(el, 250 + i * 190));
 q('#inicio > div:last-child').forEach((el) => play(el, 500, {opacity:0, transform:'translateX(90px) scale(.88)', filter:'blur(12px)'}));
-this.watch(['#inicio-info > div > div:first-child', '#inicio-info > div > div:last-child']);
+this.watch(['#inicio-info > div > div:first-child', '#inicio-info > div > div:last-child', '#inicio-mas > div']);
 return;
 }
 this.watch(groups[id]);
